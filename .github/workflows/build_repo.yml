@@ -2,6 +2,7 @@ name: Build Anikku Extension
 
 # On code push, have GitHub rebuild/recreate APK via cloud computer
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
